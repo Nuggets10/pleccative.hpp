@@ -18,10 +18,7 @@ Addition combines magnitudes according to their directions.
 - Equal magnitudes: they cancel each other, producing zero.
 
 ### Subtraction
-Removes one magnitude from another according to their respective types.
-- Same type: the magnitudes are added, and the result is positive.
-- Different types: the magnitudes compete; the larger magnitude wins, and the difference becomes the result, retaining the type of the larger magnitude.
-- Equal magnitudes: they cancel each other, producing zero.
+WIP, I had to create some rules to make it work as the original posts did not provide any.
 
 ### Multiplication
 Magnitudes are multiplied normally, while types follow a cyclic multiplication table:
